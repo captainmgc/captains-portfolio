@@ -13,3 +13,7 @@
 ## İşletme otomasyonu
 
 [WhatsApp ve CRM entegrasyonu](https://captains.tr/whatsapp-crm-entegrasyonu/) rehberinde örnek bir müşteri talebinin kayıt eşleştirmesinden satış ekibinin takip görevine kadar nasıl ilerlediğini inceleyebilirsiniz.
+
+## Yazılar
+
+[Makale gerçek, DOI yanlış. Kaynakçada bunu nasıl yakalarsınız?](kaynak-denetimi.md)
