@@ -4,6 +4,8 @@
 
 [Portföyü görüntüle](https://captainmgc.github.io/captains-portfolio/) · [Captains](https://captains.tr/)
 
+[Captains Medium yazıları](https://medium.com/@captainstr)
+
 ## Akademik araştırma
 
 [Captains PubMed MCP](https://github.com/captainmgc/captains-pubmed-mcp) ile iki aramadan dönen makaleleri PMID üzerinden karşılaştırabilirsiniz. Yeni bir terim eklediğinizde hangi yayınların geldiğini görmek için iki sorgunun tarih aralığını ve diğer filtrelerini aynı tutun. Sonuç sınırına ulaşıldığında fark yalnızca dönen kayıtları temsil eder.
