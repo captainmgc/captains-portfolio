@@ -19,3 +19,5 @@
 ## Yazılar
 
 [Makale gerçek, DOI yanlış. Kaynakçada bunu nasıl yakalarsınız?](kaynak-denetimi.md)
+
+[Google İşletme Profili nasıl açılır? Google Haritalar’a işletme ekleme rehberi](https://medium.com/p/889221fa7155)
